@@ -78,6 +78,7 @@ Check if an email is already registered in Twitter:
 - [shodan](https://shodan.io): Shodan is a search engine for Internet-connected devices.
 - [phonebook.cz](https://phonebook.cz/): Get emails by domain search.
 - [Spytox](https://www.spytox.com/email-search): Email search
+- [UserSearch](https://usersearch.com/): Username, email and phone searches with premium OSINT data from multiple providers. Some username checks need no account; full access requires an account and premium data is paid.
 - [shodan.io](https://shodan.io)
 - [wigle.net](https://wigle.net)
 - [grep.app](https://grep.app)
